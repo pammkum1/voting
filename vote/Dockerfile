@@ -6,7 +6,7 @@ RUN apt-get update && \
     apt-get install -y --no-install-recommends curl && \
     rm -rf /var/lib/apt/lists/*
 
-# Set the application directory
+# Set the application directory tag
 WORKDIR /usr/local/app
 
 # Install our requirements.txt
