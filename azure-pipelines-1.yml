@@ -13,7 +13,7 @@ resources:
 variables:
   # Container registry service connection established during pipeline creation
   dockerRegistryServiceConnection: '3f18b6e9-a203-40b6-9339-8d2dfc482f68'
-  imageRepository: 'votingdata'
+  imageRepository: 'vote'
   containerRegistry: 'pammiazurecicd.azurecr.io'
   dockerfilePath: '$(Build.SourcesDirectory)/worker/Dockerfile'
   tag: '$(Build.BuildId)'
