@@ -1,4 +1,4 @@
-# Example Voting App
+# Example Voting App to check on vm 
 
 A simple distributed application running across multiple Docker containers.
 
